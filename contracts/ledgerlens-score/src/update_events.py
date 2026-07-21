@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 with open(r'c:\Users\User\Desktop\Ledgerlens-contract\contracts\ledgerlens-score\src\events.rs', 'r') as f:
     content = f.read()
 
